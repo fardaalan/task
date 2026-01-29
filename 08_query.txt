@@ -1,0 +1,5 @@
+SELECT p.TempatTinggal
+FROM PahlawanSuper p
+JOIN Senjata s ON p.ID = s.PahlawanSuperID
+JOIN JenisSenjata js ON s.JenisSenjataID = js.ID
+WHERE js.JenisSenjata = 'Kapak';

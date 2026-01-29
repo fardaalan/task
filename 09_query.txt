@@ -1,0 +1,8 @@
+SELECT 
+    p.Nama,
+    pr.TanggalPisah
+FROM Perpisahan pr
+JOIN Pasangan ps ON pr.PasanganID = ps.ID
+JOIN Penduduk p ON ps.PendudukID = p.ID
+ORDER BY pr.TanggalPisah DESC
+LIMIT 100;

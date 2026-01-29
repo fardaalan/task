@@ -1,0 +1,4 @@
+SELECT Merek, COUNT(Model) as Count
+FROM Ponsel
+WHERE DualSim = TRUE
+GROUP BY Merek;
